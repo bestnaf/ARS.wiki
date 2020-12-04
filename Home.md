@@ -6,7 +6,7 @@ description: ARS GB MM Companion addon
 
 ####                                                        
 
-![](/bestnaf/ARS/wiki/_assets/0.png)
+![](/bestnaf/ARS/wiki/assets/0.png)
 
 ## Disclaimer
 
